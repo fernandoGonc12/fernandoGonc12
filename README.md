@@ -1,5 +1,1 @@
-- 👋 Hi, I’m @fernandoGonc12, also known as TioDoMarmitex.
-- 👀 I’m passionate about data science, Python, and robotics.
-- 🌱 I’m currently diving into the world of robotics and excited to learn even more about it.
-- 📫 You can reach me at fer4br@gmail.com or goncalves.fernando@ufms.br.
-- ⚡ Fun fact: I'm still exploring my niche, so I'm constantly experimenting with new things to discover what truly excites me.
+Just a guy experimenting with new things.
